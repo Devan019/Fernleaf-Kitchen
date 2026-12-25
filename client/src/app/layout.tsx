@@ -46,6 +46,8 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${inter.variable} h-full antialiased`}>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9641963820563153"
+     crossOrigin="anonymous"></script>
       <body className="h-full">
         <Analytics />
         <QueryProvider>
